@@ -1,0 +1,501 @@
+Customer_ID,Customer_Name,Region,Segment,Signup_Date,Tenure_Months,Monthly_Charges,Churn
+C0001,Priya Singh,North,Consumer,2025-04-03,27,139.5,No
+C0002,Vikram Rao,West,Corporate,2025-05-30,46,128.98,Yes
+C0003,Vikram Desai,East,Corporate,2024-05-07,56,108.36,No
+C0004,Ananya Jangid,South,Corporate,2024-03-05,34,24.25,No
+C0005,Priya Singh,East,Small Business,2025-05-05,22,155.75,No
+C0006,Isha Patel,East,Small Business,2024-09-11,29,21.35,No
+C0007,Neha Singh,North,Corporate,2024-09-13,59,62.24,No
+C0008,  ISHA PATEL  ,East,Small Business,2024-11-20,8,83.98,No
+C0009,Neha Kumar,West,Small Business,2024-04-22,50,116.54,No
+C0010,Ananya Verma,East,Consumer,2025-08-12,24,56.81,No
+C0011,Isha Patel,South,Small Business,2025-07-17,1,129.1,No
+C0012,Sneha Singh,North,Consumer,2025-01-23,28,97.47,Yes
+C0013,Ananya Joshi,,Corporate,2025-04-03,29,96.96,No
+C0014,Vikram Shah,South,Corporate,2024-03-04,34,59.07,Yes
+C0015,Neha Jangid,West,Consumer,2024-07-12,25,138.74,Yes
+C0016,Rohan Jangid,East,Small Business,2025-10-04,18,110.98,No
+C0017,Neha Joshi,South,Consumer,2024-10-13,25,133.03,Yes
+C0018,Priya Sharma,West,Corporate,2025-06-24,44,81.97,No
+C0019,Neha Patel,North,Consumer,2024-12-14,42,79.69,No
+C0020,Karan Joshi,South, corporate ,2025-03-01,22,27.71,No
+C0021,Arjun Rao,South,Small Business,2024-12-12,42,53.55,No
+C0022,Sneha Singh,South,Small Business,2025-07-06,27,54.48,No
+C0023,Priya Kumar,East,Consumer,2025-05-07,13,59.36,No
+C0024,Ananya Verma,South,Corporate,2024-01-14,46,119.32,No
+C0025,Priya Shah,West,Consumer,2024-03-07,39,27.24,No
+C0026,Rahul Kumar,North,Corporate,2024-05-11,20,35.96,No
+C0027,Isha Patel,East,Corporate,2024-07-28,56,99.25,No
+C0028,Sneha Sharma,North,Consumer,2024-04-16,58,84.93,No
+C0029,Sneha Kumar,East,Corporate,2025-04-14,30,150.98,No
+C0030,Isha Jangid,South,Consumer,2025-10-29,20,90.5,No
+C0031,Arjun Verma,South,Consumer,2024-01-07,54,35.34,No
+C0032,Meera Joshi,West,Small Business,2024-03-24,17,110.62,No
+C0033,Sneha Patel,North,Corporate,2025-03-06,55,48.38,Yes
+C0034,Vikram Desai,North,Small Business,2024-08-04,50,132.2,No
+C0035,Meera Jangid,North,Consumer,2025-03-11,31,52.11,No
+C0036,Vikram Sharma,North,Small Business,2024-07-28,27,158.89,No
+C0037,Rohan Verma,North,Small Business,2024-06-05,54,90.23,No
+C0038,Arjun Joshi,South,Consumer,2024-10-14,23,28.7,No
+C0039,Aarav Rao,West,Consumer,2025-10-25,15,32.8,No
+C0040,Karan Patel,South,Consumer,2024-09-14,36,141.81,Yes
+C0041,Neha Singh,West,Consumer,2024-08-12,59,87.61,No
+C0042,Rahul Jangid,South,Corporate,2024-07-14,8,113.26,Yes
+C0043,Neha Joshi,North,Small Business,2025-06-20,35,43.97,No
+C0044,Priya Singh,North,Corporate,2025-08-01,8,32.94,No
+C0045,Neha Desai,East,Consumer,2024-04-02,30,111.12,No
+C0046,Neha Rao,West,Consumer,2024-12-15,2,95.5,No
+C0047,Karan Patel,North,Small Business,2025-06-08,26,155.1,No
+C0048,Karan Verma,East,Consumer,2024-10-29,29,128.79,Yes
+C0049,Sneha Verma,West,Corporate,2024-06-24,48,48.73,No
+C0050,Neha Verma,West,Corporate,2025-06-11,37,74.82,No
+C0051,Priya Joshi,South,Consumer,2025-11-04,53,80.82,No
+C0052,Neha Singh,South,Corporate,2025-08-11,49,30.27,No
+C0053,Arjun Patel,West,Small Business,2024-05-14,50,60.0,No
+C0054,Meera Patel,East,Consumer,2024-04-19,18,37.27,No
+C0055,Karan Sharma,East,Small Business,2024-05-16,11,22.74,No
+C0056,Isha Desai,West,Small Business,2025-08-02,20,88.16,No
+C0057,Vikram Sharma,East,Corporate,2024-12-11,11,49.33,No
+C0058,Neha Kumar,West,Consumer,2024-07-16,3,69.17,No
+C0059,Priya Verma,West,Small Business,2024-03-15,4,149.1,Yes
+C0060,Isha Rao,East,Corporate,2024-06-16,59,131.29,No
+C0061,Meera Singh,West,Small Business,2025-06-01,9,92.73,No
+C0062,Rohan Kumar,North,Consumer,2025-07-02,24,107.74,No
+C0063,Ananya Kumar,East,Corporate,2024-04-25,26,48.72,No
+C0064,Karan Desai,West,Small Business,2024-10-30,23,114.43,No
+C0065,Karan Rao,West,Small Business,2025-08-20,29,62.61,No
+C0066,Ananya Joshi,North,Consumer,2024-05-21,49,92.24,No
+C0067,Rahul Singh,West,Consumer,2024-01-25,13,115.75,No
+C0068,Neha Joshi,East,Small Business,2025-03-21,6,120.23,Yes
+C0069,Karan Patel,South,Small Business,2025-11-02,58,131.13,No
+C0070,Neha Singh,North,Consumer,2025-10-13,57,51.74,No
+C0071,Vikram Joshi,South,Corporate,2024-04-27,11,96.92,No
+C0072,Karan Shah,North,Corporate,2025-05-24,46,130.89,No
+C0073,Priya Rao,South,Corporate,2025-08-14,8,31.98,No
+C0074,Karan Kumar,East,Small Business,2025-10-07,47,112.33,No
+C0075,Isha Singh,South,Consumer,2025-03-20,17,67.81,No
+C0076,Neha Patel,North,Small Business,2024-03-01,57,78.5,No
+C0077,Rahul Shah,North,Corporate,2025-10-26,57,128.14,No
+C0078,Meera Rao,South,Small Business,2024-01-04,44,152.92,Yes
+C0079,Rohan Joshi,East,Consumer,2024-03-26,8,100.3,No
+C0080,Priya Kumar,South,Corporate,2025-05-20,50,57.83,No
+C0081,Aarav Desai,South,Small Business,2024-12-26,56,128.29,Yes
+C0082,Aarav Verma,East,Small Business,2025-04-24,18,136.35,Yes
+C0083,Aarav Joshi,West,Consumer,2024-04-05,40,28.11,No
+C0084,Rahul Jangid,North,Small Business,2024-11-13,9,127.63,Yes
+C0085,Sneha Joshi,West,Corporate,2025-09-28,3,15.79,Yes
+C0086,Neha Verma,East,Small Business,2025-11-05,15,138.16,Yes
+C0087,Neha Rao,South,Consumer,2024-03-25,47,116.23,No
+C0088,Ananya Jangid,East,Corporate,2024-03-20,8,88.16,No
+C0089,Priya Verma,North,Consumer,2024-11-10,10,121.52,Yes
+C0090,Priya Singh,North,Corporate,2024-12-31,59,103.67,Yes
+C0091,Aarav Sharma,South,Consumer,2024-06-02,54,117.89,Yes
+C0092,Isha Patel,South,Corporate,2024-09-20,59,81.49,No
+C0093,Rohan Shah,South,Corporate,2024-11-08,9,152.17,No
+C0094,Vikram Joshi,South,Corporate,2024-06-29,39,151.39,Yes
+C0095,Karan Kumar,West,Consumer,2025-10-01,29,32.29,No
+C0096,Priya Desai,West,Corporate,2025-03-06,26,103.59,No
+C0097,Priya Kumar,West,Consumer,2025-08-11,14,100.3,No
+C0098,Sneha Kumar,South,Corporate,2024-11-30,29,47.71,No
+C0099,Meera Singh,North,Small Business,2025-01-17,39,109.6,No
+C0100,Arjun Shah,West,Corporate,2024-05-17,26,105.77,No
+C0101,Isha Singh,East,Corporate,2025-01-25,54,148.55,No
+C0102,Sneha Singh,North,Consumer,2024-06-21,19,136.42,No
+C0103,Aarav Sharma,East,Corporate,2025-08-30,51,23.06,No
+C0104,Ananya Patel,South,Small Business,2025-05-26,19,122.69,Yes
+C0105,Karan Verma,East,Consumer,2024-10-17,23,37.27,No
+C0106,Vikram Desai,South,Consumer,2024-12-17,58,159.34,No
+C0107,Isha Joshi,South,Consumer,2024-04-10,43,71.24,No
+C0108,Karan Jangid,South,Small Business,2025-06-13,32,38.74,No
+C0109,Neha Rao,East,Consumer,2025-11-01,34,136.67,No
+C0110,Vikram Kumar,North,Corporate,2025-08-13,24,26.61,No
+C0111,Ananya Kumar,West,Consumer,2025-10-05,10,41.23,No
+C0112,Meera Jangid,East,Corporate,2024-05-14,18,86.08,No
+C0113,Aarav Sharma,East,Corporate,2024-07-07,15,137.32,No
+C0114,Arjun Joshi,East,Corporate,2025-07-10,46,23.43,No
+C0115,Rohan Desai,East,Small Business,2025-10-13,51,84.97,No
+C0116,Arjun Shah,South,Corporate,2024-10-28,55,100.13,No
+C0117,Vikram Kumar,West,Small Business,2025-08-16,32,30.22,No
+C0118,Meera Joshi,South,Consumer,2024-10-01,11,64.13,No
+C0119,Meera Rao,East,Consumer,2025-04-28,27,59.59,No
+C0120,Arjun Jangid,West,Corporate,2024-04-29,43,106.9,No
+C0121,Rohan Kumar,South,Small Business,2025-11-20,46,145.98,No
+C0122,Meera Singh,West,Corporate,2024-11-18,53,31.55,No
+C0123,Meera Shah,North,Consumer,2025-11-04,40,155.62,No
+C0124,Isha Singh,South,Consumer,2025-11-10,45,65.24,No
+C0125,Vikram Singh,South,Small Business,2025-11-05,30,157.9,No
+C0126,Rahul Kumar,East,Small Business,2024-02-21,48,27.3,No
+C0127,Sneha Rao,West,Consumer,2024-11-07,50,20.36,No
+C0128,Arjun Patel,North,Small Business,2025-10-14,41,118.42,No
+C0129,Karan Singh,North,Corporate,2024-10-02,49,22.1,No
+C0130,Rahul Verma,East,Consumer,2024-11-06,1,89.62,No
+C0131,Isha Kumar,South,Small Business,2025-05-04,54,112.38,No
+C0132,Vikram Desai,South,Corporate,2025-06-29,52,58.35,No
+C0133,Priya Jangid,East,Corporate,2025-01-19,54,42.2,No
+C0134,Ananya Singh,West,Corporate,2024-10-24,49,159.82,Yes
+C0135,Vikram Patel,East,Corporate,2024-03-24,35,159.65,No
+C0136,Aarav Desai,North,Corporate,2024-12-13,55,87.05,Yes
+C0137,Aarav Sharma,West,Corporate,2024-09-02,13,17.56,No
+C0138,Rohan Desai,East,Corporate,2024-11-10,26,154.09,No
+C0139,Neha Jangid,West,Small Business,2024-08-30,54,49.09,No
+C0140,Sneha Shah,North,Consumer,2025-11-19,45,100.66,No
+C0141,Rohan Jangid,North,Consumer,2024-07-28,20,37.54,No
+C0142,Aarav Shah,West,Corporate,2024-06-24,48,128.65,No
+C0143,Neha Rao,South,Small Business,2025-02-16,41,133.12,No
+C0144,Ananya Patel,South,Small Business,2024-04-29,34,29.77,No
+C0145,Isha Shah,East,Consumer,2025-10-16,26,20.2,No
+C0146,Sneha Sharma,South,Corporate,2024-02-05,15,24.5,No
+C0147,Isha Desai,West,Consumer,2024-02-03,4,31.18,No
+C0148,Rohan Joshi,North,Corporate,2024-11-10,13,58.8,No
+C0149,Priya Sharma,North,Corporate,2024-07-21,7,140.1,Yes
+C0150,Sneha Kumar,South,Small Business,2024-01-21,20,77.54,No
+C0151,Vikram Jangid,West,Small Business,2024-06-09,20,50.16,No
+C0152,Arjun Jangid,South,Corporate,2025-06-04,20,149.91,Yes
+C0153,Rohan Singh,North,Small Business,2024-05-13,10,21.87,No
+C0154,Priya Sharma,East,Corporate,2025-10-15,12,19.54,No
+C0155,Ananya Jangid,South,Consumer,2024-03-03,35,100.58,No
+C0156,Sneha Verma,West,Small Business,2025-01-08,38,38.6,No
+C0157,Sneha Jangid,West,Small Business,2024-06-22,56,80.9,No
+C0158,Aarav Desai,North,Corporate,2025-05-28,49,61.17,No
+C0159,Sneha Jangid,West,Consumer,2024-12-26,25,61.06,No
+C0160,Karan Desai,West,Small Business,2024-09-25,2,39.0,No
+C0161,Sneha Singh,North,Consumer,2025-08-01,20,144.05,No
+C0162,Isha Patel,North,Small Business,2025-04-14,42,40.08,No
+C0163,Sneha Sharma,South,Consumer,2025-10-08,1,159.0,No
+C0164,Vikram Verma,North,Consumer,2024-03-04,53,92.75,No
+C0165,Karan Sharma,West,Small Business,2024-11-09,36,57.74,No
+C0166,Rahul Sharma,West,Consumer,2024-02-06,36,48.54,No
+C0167,Meera Joshi,East,Small Business,2024-05-09,34,72.44,No
+C0168,Isha Shah,West,Corporate,2024-07-06,46,157.6,No
+C0169,Neha Sharma,West,Consumer,2024-01-25,48,90.43,No
+C0170,Isha Verma,South,Small Business,2025-04-05,24,113.97,Yes
+C0171,Sneha Patel,North,Consumer,2025-04-22,12,139.55,No
+C0172,Arjun Kumar,South,Corporate,2025-09-07,45,142.36,No
+C0173,Priya Singh,South,Consumer,2025-04-01,44,128.53,No
+C0174,Isha Rao,North,Consumer,2025-05-04,52,130.72,Yes
+C0175,Ananya Singh,West,Small Business,2024-11-15,2,156.99,Yes
+C0176,Neha Verma,East,Corporate,2025-03-16,24,61.27,No
+C0177,Arjun Kumar,North,Consumer,2024-01-08,37,150.63,No
+C0178,Arjun Desai,South,Small Business,2024-09-10,24,34.01,No
+C0179,Aarav Desai,South,Small Business,2024-01-17,58,50.32,No
+C0180,Meera Verma,South,Corporate,2024-08-28,17,44.3,No
+C0181,Aarav Kumar,North,Small Business,2024-11-14,16,21.55,No
+C0182,Rahul Joshi,North,Consumer,2025-04-16,30,31.05,No
+C0183,Sneha Singh,East,Small Business,2024-07-30,53,145.74,No
+C0184,Arjun Rao,North,Corporate,2025-02-16,5,34.98,No
+C0185,Ananya Sharma,East,Consumer,2025-07-25,51,104.43,No
+C0186,Aarav Jangid,East,Small Business,2024-11-14,10,138.53,No
+C0187,Karan Jangid,North,Small Business,2025-08-16,23,73.7,No
+C0188,Aarav Jangid,East,Consumer,2025-02-26,57,32.5,No
+C0189,Arjun Jangid,North,Corporate,2024-05-04,51,41.03,No
+C0190,Rahul Jangid,East,Corporate,2025-09-07,43,138.44,No
+C0191,Vikram Shah,North,Small Business,2025-05-18,15,50.5,No
+C0192,Aarav Verma,South,Corporate,2024-01-03,47,90.06,No
+C0193,Arjun Shah,North,Small Business,2025-07-31,27,34.1,No
+C0194,Priya Kumar,West,Consumer,2025-08-07,58,38.72,No
+C0195,Priya Jangid,North,Consumer,2025-09-04,2,32.25,No
+C0196,Rohan Joshi,East,Consumer,2024-02-20,28,73.07,No
+C0197,Rohan Rao,West,Consumer,2024-04-09,50,122.53,No
+C0198,Isha Rao,North,Small Business,2025-04-22,21,22.27,No
+C0199,Meera Joshi,North,Small Business,2024-02-07,46,130.08,Yes
+C0200,Vikram Kumar,South,Consumer,2024-07-20,39,15.33,No
+C0201,Rohan Sharma,West,Corporate,2024-10-05,28,33.71,No
+C0202,Ananya Desai,East,Corporate,2024-04-17,56,61.28,No
+C0203,Sneha Joshi,East,Corporate,2025-04-05,36,83.55,No
+C0204,Vikram Patel,West,Corporate,2024-03-04,41,137.67,Yes
+C0205,Sneha Verma,West,Corporate,2025-06-06,45,158.81,No
+C0206,Rahul Desai,South,Corporate,2024-09-09,57,68.12,No
+C0207,Rohan Shah,South,Corporate,2024-04-14,44,88.8,No
+C0208,Rahul Joshi,South,Consumer,2024-10-08,21,74.18,No
+C0209,Isha Sharma,South,Consumer,2024-08-15,41,110.05,No
+C0210,Rohan Desai,West,Consumer,2025-07-17,12,127.83,No
+C0211,Rohan Joshi,South,Consumer,2024-04-30,8,54.9,No
+C0212,Sneha Joshi,East,Small Business,2025-10-02,55,44.37,No
+C0213,Isha Rao,North,Consumer,2025-02-11,37,51.99,No
+C0214,Karan Rao,East,Corporate,2024-12-29,24,114.39,Yes
+C0215,Karan Verma,West,Small Business,2025-11-04,37,79.37,No
+C0216,Sneha Desai,West,Corporate,2025-08-22,33,86.02,No
+C0217,Isha Jangid,West,Small Business,2024-10-08,55,148.96,No
+C0218,Aarav Singh,East,Corporate,2025-11-28,46,125.58,No
+C0219,Karan Jangid,South,Corporate,2025-02-28,39,56.95,No
+C0220,Arjun Kumar,East,Consumer,2024-07-19,14,133.33,No
+C0221,Arjun Sharma,North,Consumer,2024-01-28,21,130.64,No
+C0222,Karan Singh,South,Consumer,2025-02-27,7,71.56,No
+C0223,Neha Patel,South,Small Business,2024-01-19,26,104.85,No
+C0224,Meera Sharma,South,Small Business,2025-10-18,9,129.66,No
+C0225,Rahul Joshi,North,Corporate,2024-11-12,7,135.72,Yes
+C0226,Vikram Shah,North,Small Business,2024-06-19,31,114.49,No
+C0227,Aarav Rao,North,Small Business,2024-01-23,31,28.8,No
+C0228,Sneha Desai,South,Small Business,2024-07-26,28,76.59,Yes
+C0229,Isha Desai,West,Corporate,2024-08-14,48,135.66,No
+C0230,Arjun Desai,North,Small Business,2024-06-13,45,131.2,No
+C0231,Sneha Patel,South,Corporate,2025-02-02,53,28.93,No
+C0232,Sneha Sharma,West,Small Business,2024-12-23,4,15.08,No
+C0233,Priya Sharma,North,Consumer,2024-08-24,40,134.35,Yes
+C0234,Aarav Verma,North,Consumer,2024-07-06,50,93.15,No
+C0235,Ananya Desai,North,Corporate,2025-01-16,45,52.33,No
+C0236,Vikram Singh,East,Consumer,2025-05-15,28,68.35,No
+C0237,Meera Singh,North,Consumer,2025-11-04,8,27.47,No
+C0238,Aarav Verma,West,Corporate,2024-02-12,24,158.61,Yes
+C0239,Rahul Kumar,West,Small Business,2025-10-04,24,141.89,No
+C0240,Ananya Patel,South,Small Business,2025-03-08,14,110.13,No
+C0241,Aarav Shah,South,Consumer,2025-06-06,34,135.14,No
+C0242,Vikram Sharma,South,Corporate,2025-10-13,37,85.5,No
+C0243,Sneha Singh,West,Consumer,2024-03-13,50,96.38,No
+C0244,Priya Shah,West,Consumer,2024-04-23,19,96.79,No
+C0245,Arjun Sharma,West,Consumer,2024-01-07,13,144.7,No
+C0246,Rohan Verma,South,Consumer,2024-03-07,29,84.03,No
+C0247,Arjun Jangid,North,Consumer,2024-11-27,36,43.35,No
+C0248,Rohan Sharma,North,Consumer,2024-10-17,13,76.3,No
+C0249,Meera Verma,East,Corporate,2024-05-06,20,67.31,Yes
+C0250,Arjun Jangid,North,Small Business,2025-10-12,37,44.78,No
+C0251,Karan Sharma,South,Consumer,2025-06-11,7,31.72,No
+C0252,Rahul Verma,North,Small Business,2025-11-04,46,133.87,No
+C0253,Ananya Sharma,North,Corporate,2024-05-26,25,61.97,No
+C0254,Rohan Verma,East,Corporate,2025-10-09,11,156.9,No
+C0255,Sneha Rao,South,Consumer,2025-10-31,23,72.64,No
+C0256,Meera Desai,North,Corporate,2024-05-31,12,29.98,No
+C0257,Vikram Desai,South,Small Business,2025-04-11,25,77.57,No
+C0258,Isha Rao,West,Corporate,2025-05-26,24,62.74,No
+C0259,Arjun Kumar,West,Corporate,2024-07-22,40,95.39,No
+C0260,Aarav Desai,West,Corporate,2025-01-07,6,39.08,No
+C0261,Rohan Jangid,East,Small Business,2025-06-30,34,124.55,No
+C0262,Neha Rao,East,Small Business,2024-05-07,36,112.0,Yes
+C0263,Rohan Desai,East,Consumer,2024-03-13,56,98.95,Yes
+C0264,Neha Joshi,North,Small Business,2025-10-01,34,18.85,No
+C0265,Rahul Kumar,West,Consumer,2024-05-22,28,15.79,No
+C0266,Rohan Verma,East,Consumer,2025-11-22,23,96.94,No
+C0267,Ananya Singh,North,Small Business,2024-04-14,30,92.79,No
+C0268,Isha Verma,East,Corporate,2025-08-19,12,101.17,No
+C0269,Priya Patel,East,Small Business,2024-09-29,49,84.86,No
+C0270,Karan Joshi,North,Consumer,2025-09-29,26,68.65,No
+C0271,Rohan Singh,East,Small Business,2024-06-03,51,56.24,No
+C0272,Aarav Sharma,East,Consumer,2025-10-20,32,82.23,No
+C0273,Meera Joshi,East,Corporate,2024-03-20,23,104.71,Yes
+C0274,Neha Shah,South,Corporate,2025-10-14,13,35.25,No
+C0275,Rahul Sharma,South,Small Business,2024-12-24,57,73.72,No
+C0276,Rahul Sharma,South,Corporate,2025-02-11,40,141.35,No
+C0277,Priya Kumar,South,Small Business,2024-09-12,3,92.52,No
+C0278,Meera Sharma,South,Consumer,2024-05-22,43,58.76,No
+C0279,Sneha Rao,North,Small Business,2025-06-17,51,32.04,No
+C0280,Neha Patel,East,Corporate,2025-05-20,33,147.78,No
+C0281,Isha Kumar,West,Consumer,2025-11-23,4,155.47,Yes
+C0282,Vikram Jangid,North,Small Business,2024-05-18,58,28.67,No
+C0283,Vikram Verma,East,Consumer,2024-03-29,59,137.11,No
+C0284,Neha Singh,North,Small Business,2024-07-29,33,93.81,No
+C0285,Ananya Singh,South,Corporate,2025-06-18,29,81.18,No
+C0286,Rahul Desai,East,Corporate,2024-03-20,6,26.23,No
+C0287,Rahul Rao,West,Consumer,2025-08-07,37,20.1,No
+C0288,Sneha Rao,West,Small Business,2025-07-26,14,89.78,No
+C0289,Aarav Jangid,North,Consumer,2025-01-29,3,37.27,Yes
+C0290,Priya Shah,West,Consumer,2024-09-12,55,92.9,No
+C0291,Vikram Verma,North,Corporate,2025-08-27,38,140.3,No
+C0292,Priya Sharma,West,Corporate,2024-11-26,14,78.49,No
+C0293,Sneha Singh,North,Corporate,2024-03-27,33,41.51,No
+C0294,Rahul Joshi,West,Consumer,2024-04-23,27,48.15,No
+C0295,Karan Rao,East,Corporate,2025-06-18,12,30.56,No
+C0296,Aarav Shah,East,Corporate,2025-10-17,27,159.25,No
+C0297,Neha Kumar,East,Corporate,2025-11-12,5,100.98,Yes
+C0298,Meera Sharma,South,Corporate,2025-02-22,59,83.01,No
+C0299,Karan Sharma,West,Corporate,2025-07-14,50,108.99,No
+C0300,Ananya Joshi,South,Corporate,2024-05-15,52,106.5,No
+C0301,Isha Joshi,East,Small Business,2025-10-12,58,68.78,No
+C0302,Arjun Shah,East,Small Business,2024-02-01,45,81.66,No
+C0303,Arjun Patel,North,Small Business,2024-09-27,12,105.89,No
+C0304,Karan Jangid,South,Consumer,2025-01-29,7,153.63,Yes
+C0305,Arjun Jangid,North,Small Business,2024-08-17,32,143.01,No
+C0306,Rohan Patel,South,Consumer,2025-06-09,22,84.37,No
+C0307,Rahul Desai,North,Consumer,2024-09-24,8,94.78,No
+C0308,Ananya Kumar,North,Corporate,2024-06-17,47,123.46,No
+C0309,Ananya Verma,North,Corporate,2024-07-12,15,67.32,No
+C0310,Arjun Desai,North,Consumer,2025-05-18,15,124.01,No
+C0311,Arjun Patel,West,Consumer,2024-01-11,27,58.93,No
+C0312,Vikram Singh,North,Small Business,2024-02-11,56,87.2,No
+C0313,Meera Rao,East,Small Business,2024-11-26,37,144.02,No
+C0314,Arjun Kumar,South,Corporate,2025-06-16,5,17.29,No
+C0315,Ananya Kumar,West,Consumer,2024-11-11,35,95.06,No
+C0316,Karan Jangid,East,Small Business,2024-05-17,48,137.94,No
+C0317,Priya Verma,West,Corporate,2024-04-22,19,73.24,No
+C0318,Meera Rao,North,Consumer,2024-10-29,21,95.77,No
+C0319,Rahul Patel,North,Small Business,2025-06-06,4,152.65,Yes
+C0320,Aarav Joshi,West,Consumer,2025-04-14,12,40.44,No
+C0321,Neha Rao,South,Consumer,2025-06-22,9,113.27,No
+C0322,Neha Jangid,West,Corporate,2024-08-27,58,53.37,No
+C0323,Karan Jangid,East,Small Business,2025-06-26,47,126.92,No
+C0324,Rohan Jangid,West,Consumer,2025-04-18,1,97.82,No
+C0325,Rahul Jangid,North,Corporate,2025-09-20,32,132.44,Yes
+C0326,Arjun Singh,East,Corporate,2024-04-19,23,42.38,No
+C0327,Ananya Kumar,North,Small Business,2025-06-02,52,108.13,No
+C0328,Priya Kumar,West,Small Business,2025-04-01,25,148.89,Yes
+C0329,Priya Singh,North,Consumer,2025-11-09,6,82.89,Yes
+C0330,Arjun Kumar,East,Small Business,2024-06-15,18,130.43,No
+C0331,Meera Jangid,North,Small Business,2025-02-24,17,51.94,No
+C0332,Vikram Kumar,South,Consumer,2025-10-12,14,137.77,No
+C0333,Priya Patel,South,Small Business,2025-07-04,39,128.52,Yes
+C0334,Meera Verma,West,Small Business,2024-06-22,51,48.01,No
+C0335,Vikram Desai,North,Small Business,2024-03-10,38,125.2,Yes
+C0336,Priya Rao,North,Corporate,2024-03-15,44,78.98,No
+C0337,Neha Singh,South,Consumer,2024-02-02,50,123.66,No
+C0338,Neha Jangid,West,Corporate,2024-08-04,31,88.27,No
+C0339,Isha Singh,South,Small Business,2025-11-03,55,50.78,No
+C0340,Sneha Shah,North,Small Business,2025-07-11,12,130.31,No
+C0341,Isha Rao,East,Corporate,2024-04-19,60,66.05,No
+C0342,Aarav Rao,North,Consumer,2024-06-04,6,74.79,No
+C0343,Vikram Singh,West,Consumer,2025-02-24,23,157.1,No
+C0344,Rahul Singh,West,Small Business,2024-05-25,21,102.92,No
+C0345,Neha Sharma,East,Corporate,2024-11-14,14,118.23,No
+C0346,Ananya Sharma,West,Corporate,2024-11-12,21,140.44,Yes
+C0347,Arjun Rao,East,Small Business,2025-08-30,4,123.71,Yes
+C0348,Rahul Singh,South,Small Business,2025-05-29,54,46.31,No
+C0349,Isha Jangid,South,Small Business,2025-07-10,14,18.94,No
+C0350,Priya Joshi,North,Corporate,2024-09-17,45,92.08,No
+C0351,Aarav Joshi,North,Corporate,2024-08-05,13,143.77,No
+C0352,Neha Shah,East,Small Business,2024-03-30,9,155.99,No
+C0353,Isha Desai,North,Consumer,2025-08-02,11,45.71,No
+C0354,Arjun Sharma,East,Small Business,2024-02-12,60,25.74,No
+C0355,Karan Shah,South,Corporate,2024-02-29,47,106.48,No
+C0356,Ananya Shah,North,Corporate,2025-10-19,43,79.87,No
+C0357,Aarav Patel,West,Consumer,2024-10-21,48,52.8,No
+C0358,Isha Verma,West,Consumer,2025-04-27,20,114.48,No
+C0359,Rohan Singh,East,Small Business,2024-05-24,19,46.41,No
+C0360,Priya Jangid,South,Corporate,2025-11-20,35,57.03,No
+C0361,Ananya Joshi,East,Small Business,2024-04-18,38,34.59,No
+C0362,Vikram Joshi,South,Consumer,2025-03-02,5,79.79,No
+C0363,Neha Jangid,West,Small Business,2024-08-19,27,122.72,No
+C0364,Ananya Shah,North,Corporate,2024-01-26,46,83.52,No
+C0365,Karan Rao,West,Small Business,2025-10-12,30,91.66,No
+C0366,Priya Sharma,South,Corporate,2024-10-13,31,84.83,No
+C0367,Vikram Kumar,South,Consumer,2025-11-08,58,80.33,No
+C0368,Priya Sharma,East,Small Business,2025-02-14,1,77.63,No
+C0369,Karan Sharma,West,Consumer,2024-05-30,35,37.37,No
+C0370,Arjun Joshi,South,Small Business,2024-05-16,20,108.03,No
+C0371,Priya Jangid,South,Small Business,2024-06-23,55,87.53,No
+C0372,Arjun Rao,East,Consumer,2025-07-18,14,56.6,No
+C0373,Meera Shah,South,Corporate,2025-06-09,60,158.59,No
+C0374,Karan Verma,East,Small Business,2024-10-08,56,44.56,No
+C0375,Rahul Desai,West,Small Business,2025-10-19,27,157.92,No
+C0376,Vikram Singh,North,Corporate,2025-11-03,17,61.52,No
+C0377,Rahul Shah,West,Corporate,2025-02-06,39,74.21,No
+C0378,Ananya Desai,West,Corporate,2025-01-04,8,42.36,No
+C0379,Aarav Jangid,West,Consumer,2024-03-14,46,95.33,Yes
+C0380,Priya Patel,North,Consumer,2024-06-27,40,54.88,No
+C0381,Neha Shah,East,Corporate,2025-07-17,2,138.07,Yes
+C0382,Rahul Kumar,East,Small Business,2025-04-17,27,25.41,No
+C0383,Priya Sharma,East,Consumer,2025-01-18,11,146.07,No
+C0384,Rohan Jangid,West,Small Business,2025-07-19,40,120.1,No
+C0385,Rohan Kumar,East,Consumer,2025-01-26,19,84.2,No
+C0386,Karan Sharma,South,Corporate,2024-03-14,22,118.15,Yes
+C0387,Vikram Joshi,North,Small Business,2024-06-22,37,127.61,No
+C0388,Aarav Patel,North,Consumer,2025-08-28,29,102.49,No
+C0389,Rohan Jangid,North,Small Business,2025-02-06,28,75.02,No
+C0390,Vikram Rao,South,Small Business,2024-11-01,13,149.79,Yes
+C0391,Vikram Rao,North,Small Business,2024-12-22,1,125.64,No
+C0392,Rahul Rao,North,Corporate,2024-05-14,34,26.33,No
+C0393,Neha Joshi,East,Small Business,2024-12-02,26,97.92,Yes
+C0394,Karan Sharma,East,Corporate,2025-05-07,44,138.1,No
+C0395,Vikram Desai,West,Consumer,2025-10-11,59,121.3,No
+C0396,Arjun Jangid,North,Consumer,2025-05-24,28,151.67,No
+C0397,Neha Verma,East,Corporate,2025-04-04,23,138.5,Yes
+C0398,Ananya Rao,East,Consumer,2024-03-27,16,115.47,No
+C0399,Ananya Sharma,South,Corporate,2025-04-14,41,64.26,Yes
+C0400,Isha Singh,East,Corporate,2024-04-08,18,63.58,No
+C0401,Sneha Verma,North,Consumer,2024-01-25,27,153.18,No
+C0402,Arjun Verma,North,Small Business,2025-04-27,30,35.54,No
+C0403,Priya Sharma,East,Corporate,2025-01-14,18,35.27,No
+C0404,Vikram Shah,South,Corporate,2024-07-07,17,19.65,No
+C0405,Sneha Joshi,South,Corporate,2025-06-15,7,17.0,No
+C0406,Sneha Desai,North,Corporate,2025-06-19,49,69.79,No
+C0407,Priya Sharma,East,Consumer,2025-03-18,31,65.0,No
+C0408,Priya Singh,North,Small Business,2025-08-06,57,18.23,No
+C0409,Rohan Jangid,West,Small Business,2025-06-22,48,106.69,No
+C0410,Karan Sharma,West,Corporate,2024-09-13,27,94.31,Yes
+C0411,Priya Rao,East,Consumer,2024-05-13,1,80.61,No
+C0412,Aarav Kumar,North,Consumer,2024-04-15,59,83.86,No
+C0413,Karan Rao,East,Corporate,2025-11-20,16,88.09,Yes
+C0414,Aarav Rao,West,Corporate,2025-05-26,31,155.81,Yes
+C0415,Karan Verma,West,Corporate,2024-04-24,27,55.53,No
+C0416,Sneha Shah,North,Consumer,2025-09-30,59,42.04,No
+C0417,Arjun Desai,East,Small Business,2025-01-29,13,113.61,Yes
+C0418,Arjun Jangid,South,Corporate,2024-12-20,22,65.58,No
+C0419,Meera Desai,North,Small Business,2024-03-11,52,97.93,No
+C0420,Ananya Desai,West,Consumer,2025-06-02,3,86.72,Yes
+C0421,Karan Singh,North,Corporate,2024-08-28,8,132.01,No
+C0422,Priya Singh,East,Consumer,2024-10-18,43,158.96,No
+C0423,Priya Shah,South,Consumer,2025-07-31,32,40.8,No
+C0424,Aarav Rao,West,Consumer,2025-02-27,16,20.74,No
+C0425,Arjun Jangid,West,Corporate,2025-07-31,2,55.51,Yes
+C0426,Ananya Desai,East,Consumer,2025-11-17,21,62.55,No
+C0427,Rahul Jangid,North,Corporate,2024-07-23,46,158.67,No
+C0428,Isha Shah,East,Small Business,2025-10-15,19,127.22,No
+C0429,Ananya Verma,West,Consumer,2024-04-28,27,126.2,No
+C0430,Aarav Rao,North,Consumer,2024-12-10,6,159.17,No
+C0431,Sneha Joshi,West,Corporate,2024-04-03,3,126.68,No
+C0432,Vikram Verma,West,Consumer,2024-08-31,6,55.01,No
+C0433,Meera Kumar,North,Small Business,2024-11-19,16,71.95,No
+C0434,Rahul Jangid,East,Corporate,2025-08-25,54,76.77,No
+C0435,Aarav Kumar,West,Corporate,2024-11-23,16,87.89,No
+C0436,Meera Shah,East,Small Business,2025-01-20,25,134.47,No
+C0437,Aarav Singh,West,Corporate,2024-12-13,59,136.53,Yes
+C0438,Vikram Patel,North,Small Business,2024-06-07,50,99.7,No
+C0439,Neha Patel,South,Corporate,2024-09-04,34,119.55,Yes
+C0440,Rahul Verma,North,Corporate,2024-01-09,5,89.28,Yes
+C0441,Arjun Patel,South,Consumer,2024-10-06,57,144.74,Yes
+C0442,Priya Shah,East,Consumer,2024-08-21,44,79.19,No
+C0443,Karan Rao,West,Small Business,2025-06-18,28,141.52,No
+C0444,Neha Sharma,South,Consumer,2025-09-20,7,149.8,No
+C0445,Sneha Desai,East,Small Business,2025-04-22,28,75.34,No
+C0446,Rohan Jangid,North,Corporate,2024-11-30,43,24.74,Yes
+C0447,Priya Desai,West,Small Business,2025-02-15,40,28.63,No
+C0448,Arjun Verma,West,Corporate,2024-12-07,9,61.42,No
+C0449,Ananya Jangid,East,Corporate,2025-08-07,4,68.49,No
+C0450,Rahul Patel,North,Corporate,2025-05-02,16,105.91,No
+C0451,Karan Shah,South,Small Business,2025-11-29,47,69.94,No
+C0452,Sneha Shah,East,Corporate,2024-03-27,55,130.08,Yes
+C0453,Neha Joshi,South,Corporate,2025-01-12,60,81.46,Yes
+C0454,Aarav Patel,West,Small Business,2025-05-08,46,88.61,No
+C0455,Meera Joshi,East,Small Business,2025-10-10,37,124.41,No
+C0456,Aarav Sharma,West,Corporate,2024-03-10,34,46.36,No
+C0457,Ananya Kumar,South,Consumer,2024-01-15,12,64.16,No
+C0458,Karan Sharma,South,Consumer,2024-12-12,54,125.81,Yes
+C0459,Rahul Rao,East,Consumer,2024-04-25,43,103.53,No
+C0460,Karan Sharma,West,Small Business,2024-02-20,44,21.26,Yes
+C0461,Neha Rao,West,Corporate,2024-08-07,46,83.39,No
+C0462,Priya Desai,East,Small Business,2025-07-04,32,77.52,No
+C0463,Meera Rao,West,Corporate,2025-08-01,5,70.78,Yes
+C0464,Priya Jangid,East,Small Business,2024-07-11,11,125.79,No
+C0465,Rohan Sharma,South,Consumer,2025-10-29,5,73.47,Yes
+C0466,Arjun Rao,South,Corporate,2024-08-19,13,43.73,No
+C0467,Isha Shah,East,Corporate,2024-04-18,23,134.88,Yes
+C0468,Priya Joshi,East,Consumer,2024-05-27,53,68.59,No
+C0469,Sneha Patel,North,Small Business,2025-05-03,5,120.54,Yes
+C0470,Aarav Sharma,South,Consumer,2025-11-24,52,136.15,Yes
+C0471,Rohan Sharma,West,Corporate,2025-01-15,52,49.03,No
+C0472,Sneha Singh,South,Consumer,2025-09-12,30,87.6,No
+C0473,Vikram Verma,North,Corporate,2025-10-23,4,84.26,No
+C0474,Neha Joshi,South,Corporate,2025-06-18,16,75.69,No
+C0475,Sneha Kumar,West,Corporate,2024-10-26,20,59.29,No
+C0476,Aarav Patel,South,Small Business,2025-07-18,53,102.31,Yes
+C0477,Neha Verma,North,Consumer,2024-03-09,15,36.84,Yes
+C0478,Sneha Singh,North,Consumer,2024-05-04,60,21.51,No
+C0479,Rohan Shah,South,Corporate,2024-08-28,46,67.08,Yes
+C0480,Rahul Rao,South,Corporate,2025-11-10,16,42.48,No
+C0481,Meera Shah,South,Small Business,2024-06-03,48,124.2,No
+C0482,Rahul Jangid,East,Small Business,2025-01-03,34,58.12,No
+C0483,Vikram Joshi,West,Corporate,2025-09-28,59,75.45,No
+C0484,Arjun Patel,West,Small Business,2024-09-29,15,91.51,Yes
+C0485,Isha Patel,North,Small Business,2024-03-09,12,125.97,Yes
+C0486,Neha Singh,South,Small Business,2024-03-15,5,115.32,No
+C0487,Aarav Verma,West,Small Business,2025-09-16,44,100.0,No
+C0488,Rahul Rao,East,Small Business,2024-02-11,36,111.33,No
+C0489,Arjun Rao,South,Corporate,2024-12-14,10,44.35,No
+C0490,Rohan Shah,West,Corporate,2024-02-10,3,73.62,No
+C0491,Arjun Joshi,West,Corporate,2025-03-11,44,108.02,No
+C0492,Neha Shah,West,Corporate,2024-01-18,37,29.67,No
+C0493,Neha Verma,North,Consumer,2025-01-23,41,28.11,No
+C0494,Aarav Singh,South,Corporate,2025-09-21,50,101.05,No
+C0495,Karan Kumar,South,Corporate,2025-08-09,52,119.88,No
+C0496,Sneha Sharma,West,Small Business,2025-07-01,9,42.99,No
+C0497,Arjun Shah,North,Small Business,2025-11-20,15,30.33,No
+C0498,Rohan Desai,West,Corporate,2025-08-08,47,131.39,Yes
+C0499,Rohan Rao,West,Small Business,2024-05-11,25,22.39,No
+C0500,Meera Shah,East,Corporate,2025-11-25,34,45.7,No
